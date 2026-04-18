@@ -123,7 +123,7 @@ const teamMembers2 = [
 
           {/* Right-aligned Button */}
             <button className='teamswitchbtn' onClick={() => setTeamMembers(teamMembers === '2025' ? '2024' : '2025')}>
-              {teamMembers === '2025' ? '2024-25' : '2023-24'}
+              {teamMembers === '2025' ? '2025-26' : '2023-24'}
             </button>
         </div>
 

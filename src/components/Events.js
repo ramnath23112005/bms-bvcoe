@@ -1,17 +1,17 @@
 import React, {useEffect, useState} from 'react'
-import bibo from '../assets/events/bibo.png'
-import cpc1 from '../assets/events/cpc1.png'
-import bvest from '../assets/events/bvest.png'
-import udd from '../assets/events/uddeshya.png'
-import aksh from '../assets/events/aksh.png'
-import event1 from '../assets/events/event1.jpg'
-import event2 from '../assets/events/event2.jpg'
-import event3 from '../assets/events/event3.jpg'
-import event4 from '../assets/events/event4.jpg'
-import mod1 from '../assets/events/mod1.jpg'
-import udd3_Cover from '../assets/events/udd3_Cover.jpeg'
-import pause3 from '../assets/events/pause3.jpeg'
-import bloom2 from '../assets/events/bloom2.jpeg'
+import bibo from '../assets/events/new/bibo.png'
+import cpc1 from '../assets/events/new/cpc1.png'
+import bvest from '../assets/events/new/bvest.png'
+import udd from '../assets/events/new/uddeshya.png'
+import aksh from '../assets/events/new/aksh.png'
+import event1 from '../assets/events/new/event1.jpg'
+import event2 from '../assets/events/new/event2.jpg'
+import event3 from '../assets/events/new/event3.jpg'
+import event4 from '../assets/events/new/event4.jpg'
+import mod1 from '../assets/events/new/mod1.jpg'
+import udd3_Cover from '../assets/events/new/udd3_Cover.jpeg'
+import pause3 from '../assets/events/new/pause3.jpeg'
+import bloom2 from '../assets/events/new/bloom2.jpeg'
 import {motion} from 'framer-motion'
 import EventModal from './EventModal'
 import { IoIosArrowBack, IoIosArrowForward } from "react-icons/io";
@@ -46,6 +46,52 @@ const Events = ({events_ref,scrollvar,setShowModal}) => {
 
     const [activeIndex, setActiveIndex] = useState(0);
   const items = [
+    {
+        xml: 
+                <div className="eventsCarousel" >
+                            <div>
+                                <div className='eventsHeading'>Events</div>
+                                <div className='eventsSubHeading'>2024-25</div>
+                            </div>
+                            <div className='bentoGrid bento2'>
+                                    <motion.div className='event2425_1' variants={slideAnimation}
+                                        onClick={() => {setShowEventModal(true); setEventName('event2425_1')}}
+                                        initial={{opacity:0}}
+                                        animate={inView?"visible":""}
+                                        transition={slideAnimation.transition}
+                                    >
+                                        <img src={mod1} alt=""/>
+                                    </motion.div>
+        
+                                    <motion.div className='event2425_2' variants={slideAnimation}
+                                        onClick={() => {setShowEventModal(true); setEventName('event2425_2')}}
+                                        initial={{opacity:0}}
+                                        animate={inView?"visible":""}
+                                        transition={slideAnimation.transition}
+                                    >
+                                        <img src={udd3_Cover} alt=""/>
+                                    </motion.div>
+        
+                                    <motion.div className='event2425_3' variants={slideAnimation}
+                                        onClick={() => {setShowEventModal(true); setEventName('event2425_3')}}
+                                        initial={{opacity:0}}
+                                        animate={inView?"visible":""}
+                                        transition={slideAnimation.transition}
+                                    >
+                                        <img src={pause3} alt=""/>
+                                    </motion.div>
+        
+                                    <motion.div className='event2425_4' variants={slideAnimation}
+                                        onClick={() => {setShowEventModal(true); setEventName('event2425_4')}}
+                                        initial={{opacity:0}}
+                                        animate={inView?"visible":""}
+                                        transition={slideAnimation.transition}
+                                    >
+                                        <img src={bloom2} alt=""/>
+                                    </motion.div>
+                            </div>
+            </div>
+    },
     {
         xml: 
                 <div className="eventsCarousel" >
@@ -157,52 +203,6 @@ const Events = ({events_ref,scrollvar,setShowModal}) => {
 
                             </div>
                 </div>
-    },
-    {
-        xml: 
-                <div className="eventsCarousel" >
-                            <div>
-                                <div className='eventsHeading'>Events</div>
-                                <div className='eventsSubHeading'>2024-25</div>
-                            </div>
-                            <div className='bentoGrid bento2'>
-                                    <motion.div className='event2425_1' variants={slideAnimation}
-                                        onClick={() => {setShowEventModal(true); setEventName('event2425_1')}}
-                                        initial={{opacity:0}}
-                                        animate={inView?"visible":""}
-                                        transition={slideAnimation.transition}
-                                    >
-                                        <img src={mod1} alt=""/>
-                                    </motion.div>
-        
-                                    <motion.div className='event2425_2' variants={slideAnimation}
-                                        onClick={() => {setShowEventModal(true); setEventName('event2425_2')}}
-                                        initial={{opacity:0}}
-                                        animate={inView?"visible":""}
-                                        transition={slideAnimation.transition}
-                                    >
-                                        <img src={udd3_Cover} alt=""/>
-                                    </motion.div>
-        
-                                    <motion.div className='event2425_3' variants={slideAnimation}
-                                        onClick={() => {setShowEventModal(true); setEventName('event2425_3')}}
-                                        initial={{opacity:0}}
-                                        animate={inView?"visible":""}
-                                        transition={slideAnimation.transition}
-                                    >
-                                        <img src={pause3} alt=""/>
-                                    </motion.div>
-        
-                                    <motion.div className='event2425_4' variants={slideAnimation}
-                                        onClick={() => {setShowEventModal(true); setEventName('event2425_4')}}
-                                        initial={{opacity:0}}
-                                        animate={inView?"visible":""}
-                                        transition={slideAnimation.transition}
-                                    >
-                                        <img src={bloom2} alt=""/>
-                                    </motion.div>
-                            </div>
-            </div>
     },
   ];
 

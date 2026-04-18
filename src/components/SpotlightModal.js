@@ -1,5 +1,5 @@
 import React, { useRef } from 'react'
-import bloom from '../assets/events/bloom.png'
+import bloom from '../assets/events/new/bloom.png'
 
 const SpotlightModal = ({onClose}) => {
 
